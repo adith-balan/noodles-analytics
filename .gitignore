@@ -25,3 +25,4 @@ data/rejects/
 # Database backups
 backups/
 *.sql
+*.mp4
