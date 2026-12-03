@@ -23,7 +23,7 @@ The data covers social engagement only, so I made no claims about price.
 
 Code, documentation and a 10-minute demo:
 GitHub: https://github.com/adith-balan/noodles-analytics
-Video: https://youtu.be/0jmh17U3cb8
+Video: https://youtu.be/tX7iMPNjafs
 
 Optional closing line: I'm building my data analytics career and I'm open to junior analyst roles in New Zealand.
 
